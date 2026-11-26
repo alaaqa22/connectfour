@@ -1,0 +1,11 @@
+# Compiled Java classes and IDE build output
+*.class
+/out/
+/bin/
+
+# IntelliJ IDEA project and workspace files
+.idea/
+*.iml
+
+# macOS Finder metadata
+.DS_Store
